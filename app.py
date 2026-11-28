@@ -117,7 +117,7 @@ class ClickBLE:
             self.logger.debug(f'Message type is "{const.types[type]}"')
             self.logger.debug(f'Message data is {data_dict}')
             if type == const.BATTERY_LEVEL_TYPE:
-                self.logger.info(f'Current battery level is {data_dict['2']}')
+                self.logger.info(f'Current battery level is {data_dict["2"]}')
             elif type == const.CLICK_NOTIFICATION_MESSAGE_TYPE:
                 """
                 appears that the message will have two keys for each button
